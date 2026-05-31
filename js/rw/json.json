@@ -1,0 +1,22 @@
+{
+	"rws": [
+		{
+			"image": "./media/student-1.jpg",
+			"title": "John Doe, 19",
+			"description": "When John Doe sent an application for a free session with a well explained letter of his current situation, I knew he was going to be one of the most successfull students of mine who will be understanding math.",
+			"school": "Harvard, Computer Science"
+		},
+		{
+			"image": "./media/student-2.jpg",
+			"title": "Anna Voe",
+			"description": "Donec vel justo eros. Integer id vulputate nulla. Nullam faucibus mi turpis, quis efficitur quam placerat vitae. Suspendisse et.",
+			"school": "Harvard, Computer Science"
+		},
+		{
+			"image": "./media/student-3.jpg",
+			"title": "Muriana Kimbelton",
+			"description": "Integer id venenatis sem. Quisque a velit ligula. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere nunc.",
+			"school": "Harvard, Computer Science"
+		}
+	]
+}

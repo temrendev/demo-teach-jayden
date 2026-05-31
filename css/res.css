@@ -1,0 +1,742 @@
+
+
+
+
+@media screen and (max-width: 1920px){}
+@media screen and (max-width: 1600px){}
+@media screen and (max-width: 1440px){}
+@media screen and (max-width: 1200px){
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Header Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body header{
+		padding: 32px 64px;
+	}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Hero Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #wr-hero-content svg{
+		top: -144px;
+		width: 960px;
+	}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[teaching Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-teaching .row{
+		width: 960px;
+	}
+}
+@media screen and (max-width: 1025px){
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Hero Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #wr-hero-heading{
+		margin-bottom: 64px;
+	}
+
+	body #wr-hero-content svg{
+		top: -144px;
+		width: 960px;
+	}
+
+}
+@media screen and (max-width: 1024px){
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Hero Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-hero{	}
+
+		body #wr-hero-heading img{
+			width: 320px;
+		}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	 [About Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-about .col-2{
+		width: 360px;
+	}
+		body #sec-about img{
+			margin-right: 32px;
+		}
+
+}
+@media screen and (max-width: 960px){
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Header Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body header nav{
+		display: flex;
+		display: none;
+		align-items: center;
+	}
+		body header ul{
+			margin-right: 24px;
+		}
+			body header li:not(:last-child){
+				/*display: none;*/
+			}
+		body header #btn-menu{
+			display: block;
+		}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Hero Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #wr-hero-heading{
+		flex-direction: column-reverse;
+		margin-bottom: 96px;
+	}
+		body #wr-hero-heading p{
+			text-align: center;
+		}
+
+	body #wr-hero-content svg{
+		top: -128px;
+		width: 768px;
+	}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Teaching Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-teaching .row{
+		width: 768px;
+	}
+
+
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Story Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-story{
+		width: auto;
+		padding: 0px 32px;
+	}
+}
+@media screen and (max-width: 860px){
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Hero Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #wr-hero-content p:last-of-type{
+		width: 100%;
+	}
+}
+@media screen and (max-width: 768px){
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Hero Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-hero{
+		padding-bottom: 80px;
+		overflow: hidden;
+	}
+	body #wr-hero-heading{
+		margin-bottom: 32px;
+	}
+	body #wr-hero-content svg{
+		top: -64px;
+		width: 120%;
+	}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[About Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-about{
+		flex-direction: column;
+		padding-top: 0px;
+	}
+		body #sec-about img{
+			margin-right: 0px;
+			margin-bottom: 32px;
+		}
+
+		body #sec-about .col-2{
+			width: 480px;
+		}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Teaching Section]
+		
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-teaching{
+		padding-top: 0px;
+		padding-bottom: 40px;
+	}
+		body #sec-teaching .row{
+			width: 480px;
+		}
+			
+			body #sec-teaching .row:nth-child(1){
+				flex-direction: column-reverse;
+			}
+			body #sec-teaching .row:nth-child(2){
+				flex-direction: column;
+			}		
+			body #sec-teaching .row:nth-child(3){
+				flex-direction: column-reverse;
+			}
+
+			body #sec-teaching .row-content,
+			body #sec-teaching .row-media{
+				width: 100%;
+			}
+			body #sec-teaching .row-media{
+				padding: 0px;
+				margin-bottom: 32px;
+			}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Story Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #slider-content > p:first-of-type{
+		margin-bottom: 12px;
+	}
+}
+@media screen and (max-width: 640px){
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Header Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body header{
+		padding: 16px 32px;
+	}
+		body header li:last-child{
+			display: none;
+		}
+		body header img{
+			height: 48px;
+		}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Hero Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #wr-hero-content{
+		padding: 0px 32px;
+	}
+
+	body #wr-hero-content svg{
+		width: 90%;
+		opacity: 0.6;
+	}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Teaching Section]
+		
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-teaching{
+		padding: 0px;
+	}
+
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Story Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-story{
+		width: 320px;
+		margin: 0px auto;
+		padding: 0px;
+	}
+	body #story-slider{
+		flex-direction: column;
+		height: 480px;
+	}
+		body #slider-media{
+			width: auto;
+			height: 240px;
+			border-top-right-radius: 12px;
+			border-bottom-left-radius: 0px;
+		}
+		body #slider-content{
+			border-left: 5px solid #E5C7AC;
+			border-top: none;
+			border-top-right-radius: 0px;
+			border-bottom-left-radius: 12px;
+		}
+			body #slider-content h3{
+				font-size: 28px;
+			}
+			body #slider-content > p:first-of-type {
+				font-size: 18px;
+			}
+
+		body #wr-story-nav{
+			right: 16px;
+		}
+
+}
+@media screen and (max-width: 480px){
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Header Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body header{
+		padding: 32px;
+	}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Hero Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-hero{
+		padding-top: 128px;
+	}
+		body #wr-hero-heading{
+			padding: 0px 16px;
+			margin-bottom: 16px;
+		}
+			body #wr-hero-heading img{
+				width: 224px;
+			}
+			body #wr-hero-heading p{
+				width: 100%;
+				font-size: 48px;
+				line-height: 56px;
+			}
+
+	body #wr-hero-content p:first-of-type{
+		font-size: 24px;
+	}
+
+	body #wr-hero-content p:last-of-type{
+		margin: 8px auto;
+		font-size: 18px;
+		line-height: 26px;
+	}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[About Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-about .col-2{
+		width: auto;
+		padding: 0px 16px;
+	}
+		body #sec-about img{
+			width: 320px;
+		}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Teaching Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-teaching .row{
+		width: auto;
+		padding: 0px 16px;
+	}
+
+
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+}
+@media screen and (max-width: 400px){
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Header Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body header img{
+		height: 48px;
+	}
+	body header #btn-menu svg{
+		width: auto;
+		height: 24px;
+	}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Hero Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-hero{
+		padding-top: 116px;
+	}
+		body #wr-hero-content svg{
+			width: 130%;
+		}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[About Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-about p{
+		font-size: 16px;
+		line-height: 26px;
+	}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Teaching Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-teaching h3{
+		font-size: 32px;
+	}
+	body #sec-teaching p{
+		font-size: 16px;
+		line-height: 26px;		
+	}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Story Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #slider-desc p{
+		font-size: 16px;
+		line-height: 22px;
+	}
+
+}
+@media screen and (max-width: 360px){
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Header Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body header{
+		padding: 8px 16px;
+	}
+		body header img{
+			height: 40px;
+		}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Hero Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-hero{
+		padding-top: 84px;
+	}
+		body #wr-hero-heading,
+		body #wr-hero-content{
+			padding: 0px 16px;
+		}
+			body #wr-hero-heading p{
+				font-size: 48px;
+			}
+			body #wr-hero-content svg{
+				top: 0px;
+			}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[About Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-about img{
+		width: 288px;
+	}
+}
+@media screen and (max-width: 320px){
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Hero Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #wr-hero-heading p{
+		font-size: 32px;
+		line-height: 40px;
+	}
+
+
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Story Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-story{
+		width: calc(100% - 32px);
+	}
+}
+
+
+
+
+@media screen and (min-width: 768px){
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Footer Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body footer{
+		flex-direction: row;
+		justify-content: center;
+		padding: 48px 0px;
+	}
+		body footer .col{
+			margin-right: 64px;
+			margin-bottom: 0px;
+		}
+		body footer .col:last-child{
+			margin-right: 0px;
+		}
+}
+@media screen and (min-width: 820px){
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Price Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-price{
+		justify-content: center;
+		padding: 48px 0px 24px;
+	}
+}
+@media screen and (min-width: 960px){
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Price Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body .package{
+		width: 288px;
+	}
+		body .package-heading h2{
+			font-size: 28px;
+		}
+		body .package-heading p{
+			font-size: 18px;
+			line-height: 24px;
+		}
+		body .feature-row{
+			margin-bottom: 14px;
+		}
+		body .feature-col p:first-of-type{
+			font-size: 18px;
+		}
+		body .feature-col p:nth-child(3){
+			font-size: 16px;
+		}
+
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Footer Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body footer .col{
+		margin-right: 128px;
+	}
+}
+@media screen and (min-width: 1024px){
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Price Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body #sec-price{
+		padding: 80px 0px 80px;
+	}
+	body .package{
+		margin-right: 64px;
+	}
+
+
+	body header nav{
+		display: flex;
+	}
+		body header #btn-menu{
+			display: none;
+		}
+
+
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Footer Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body footer{
+	}
+}
+@media screen and (min-width: 1120px){
+	/* 	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	
+		*	[Price Section]
+	
+		+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+	*/
+	body .package{
+		margin-right: 80px;
+	}	
+
+}
+
+
